@@ -3,7 +3,7 @@ titulo: "CASA BOULEVARD OLIVERO "
 estado: disponible
 destacada: true
 operacion: Venta
-tipo: Lote
+tipo: Casa
 localidad: HUINCA RENANCÓ
 ubicacion: BOULEVARD OLIVERO
 precio: 90000
