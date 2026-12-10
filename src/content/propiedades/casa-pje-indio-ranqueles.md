@@ -1,5 +1,5 @@
 ---
-titulo: "CASA PJE INDIO RANQUELES "
+titulo: "CASA PJE INDIOS RANQUELES "
 estado: disponible
 destacada: true
 operacion: Venta
