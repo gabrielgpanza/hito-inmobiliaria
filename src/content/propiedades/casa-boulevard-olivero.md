@@ -6,7 +6,7 @@ operacion: Venta
 tipo: Casa
 localidad: HUINCA RENANCÓ
 ubicacion: BOULEVARD OLIVERO
-precio: 90000
+precio: 80000
 moneda: USD
 financiacion: SI, CONSULTAR EN HITO.
 dormitorios: 2
