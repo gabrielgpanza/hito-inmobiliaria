@@ -3,7 +3,7 @@ titulo: CASA PJE. MANUEL ESTRADA
 estado: disponible
 destacada: true
 operacion: Venta
-tipo: Lote
+tipo: Casa
 localidad: HUINCA RENANCÓ
 ubicacion: PASAJE MANUEL ESTRADA
 precio: 65000
