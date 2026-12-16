@@ -3,7 +3,7 @@ titulo: CASA OSCAR CIVALERO
 estado: disponible
 destacada: true
 operacion: Venta
-tipo: Lote
+tipo: Casa
 localidad: HUINCA RENANCÓ
 ubicacion: OSCAR CIVALERO 648
 precio: 170000
