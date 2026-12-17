@@ -1,5 +1,5 @@
 ---
-titulo: Santa Rosa de Calamuchita
+titulo: SANTA ROSA DE CALAMUCHITA
 estado: disponible
 destacada: true
 operacion: Venta
